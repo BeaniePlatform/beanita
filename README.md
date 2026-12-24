@@ -1,3 +1,5 @@
+> **Deprecated: beanita is no longer maintained. Use a real MongoDB server.**
+
 ## Beanita
 
 Local MongoDB-like database, based on [Mongita](https://github.com/scottrogowski/mongita) and prepared to work with [Beanie ODM](https://github.com/roman-right/beanie)
